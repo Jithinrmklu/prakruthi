@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<!--[if IE 7]><html class="no-js ie7 oldie" lang="en-US"> <![endif]-->
+<!--[if IE 8]><html class="no-js ie8 oldie" lang="en-US"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <!--[if IE]><meta http-equiv="X-UA-Compatible" content="IE=edge"><![endif]-->
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="agency, ecommerce">
+      
+
+        <title>Prakrithifoods.in crafted to preserve authentic taste</title>
+
+        <!-- Favicon -->
+       <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+
+        <!-- Font Icon -->
+        <link href="assets/css/plugin/font-awesome.min.css" rel="stylesheet" type="text/css">  
+
+        <!-- CSS Global -->
+        <link href="assets/css/plugin/bootstrap.min.css" rel="stylesheet" type="text/css">  
+        <link href="assets/css/plugin/bootstrap-select.min.css" rel="stylesheet" type="text/css">           
+        <link href="assets/css/plugin/animate.css" rel="stylesheet" type="text/css"> 
+        <link href="assets/css/plugin/subscribe-better.css" rel="stylesheet" type="text/css"> 
+        <link href="assets/css/plugin/owl.carousel.min.css" rel="stylesheet" type="text/css">
+        <!-- Custom CSS -->
+        <link href="assets/css/theme.css" rel="stylesheet" type="text/css">
+        
+       <!-- Prakrithi Foods — Responsive Over-banner Menu (contrast fixed) -->
+<!-- Prakrithi Foods — Logo-transparent + Dark menu bar (paste inside banner wrapper) -->
+<div id="prakrithi-menu" aria-hidden="false" style="position:absolute;top:0;left:0;right:0;z-index:9999;">
+  <div class="pf-bar">
+    <div class="pf-left">
+      <a href="index.html"> <img alt="" src="assets/img/logo/main-logo.png" />  </a>
+    </div>
+
+    <div class="pf-menu-bg"> <!-- dark background only here -->
+      <button class="pf-burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="pf-panel">
+        <span class="pf-burger-line"></span>
+        <span class="pf-burger-line"></span>
+        <span class="pf-burger-line"></span>
+      </button>
+
+      <nav id="pf-panel" class="pf-nav" aria-label="Primary">
+         <ul class="pf-links" role="menubar">
+          <li role="none"><a role="menuitem" href="index.html">Home</a></li>
+          <li role="none"><a role="menuitem" href="pickles.html">Pickles</a></li>
+          <li role="none"><a role="menuitem" href="masala.html">Masalas</a></li>
+          <li role="none"><a role="menuitem" href="foods.html">Other Products</a></li>
+          <li role="none"><a role="menuitem" href="recipes.html">Recipes</a></li>
+          <li role="none"><a role="menuitem" href="about-us.html">About</a></li>
+         </ul>
+        <div class="pf-cta-wrap">
+          <a class="pf-cta" href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <style>
+    /* Scoped to #prakrithi-menu */
+    #prakrithi-menu { --pf-height: 72px; --pf-menu-bg: rgba(17,17,17,0.90); --pf-contrast: #fff; --pf-accent: #ff7d1a; --pf-panel-bg: rgba(17,17,17,0.96); font-family:inherit; pointer-events:auto; }
+    #prakrithi-menu * { box-sizing: border-box; }
+
+    /* Layout: left (brand) / right (dark menu background) */
+    .pf-bar {
+      height: var(--pf-height);
+        min-height: 125px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding: 0 14px;
+      background: transparent; /* overall header transparent */
+      position: relative;
+      gap: 12px;
+    }
+
+    .pf-left { display:flex; align-items:center; gap:12px; padding-left:8px; }
+    .pf-brand {
+      font-weight:700;
+      text-decoration:none;
+      color: var(--pf-contrast);
+      font-size: 20px;
+      padding: 6px 8px;
+      background: transparent; /* brand area no background */
+      display:inline-block;
+    }
+
+    /* Dark menu container on right */
+    .pf-menu-bg {
+      display:flex;
+      align-items:center;
+      gap:12px;
+      padding: 8px 14px;
+      background: var(--pf-menu-bg);
+      border-radius: 999px; /* pill shape */
+      box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+      margin-right: 12px;
+    }
+
+    /* Desktop nav */
+    .pf-nav { display:flex; align-items:center; gap:14px; }
+    .pf-links { display:flex; gap:10px; list-style:none; margin:0; padding:0; align-items:center; }
+    .pf-links a {
+      display:inline-block;
+      padding:8px 10px;
+      text-decoration:none;
+      color:var(--pf-contrast);
+      font-size:15px;
+      border-radius:6px;
+      transition: background .12s, transform .12s;
+    }
+    .pf-links a:focus,
+    .pf-links a:hover { background: rgba(255,255,255,0.06); transform: translateY(-1px); outline:none; }
+
+    .pf-cta-wrap { margin-left:6px; }
+    .pf-cta {
+      padding:9px 12px;
+      background: linear-gradient(90deg, var(--pf-accent), #ff9d3a);
+      color: #fff;
+      text-decoration:none;
+      border-radius:8px;
+      font-weight:600;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.28);
+    }
+
+    /* Burger */
+    .pf-burger{
+      display:none; width:42px; height:42px; border-radius:50%; border:none;
+      background:rgba(255,255,255,0.12); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px);
+      cursor:pointer; flex-direction:column; align-items:center; justify-content:center; gap:4.5px;
+      box-shadow:0 2px 10px rgba(0,0,0,0.18);
+    }
+    .pf-burger-line{display:block; width:20px; height:2.3px; background:var(--pf-contrast); border-radius:999px; transition:.26s;}
+    #prakrithi-menu.pf-open .pf-burger-line:nth-child(1){transform:translateY(6.8px) rotate(45deg);}
+    #prakrithi-menu.pf-open .pf-burger-line:nth-child(2){opacity:0;transform:scaleX(0);}
+    #prakrithi-menu.pf-open .pf-burger-line:nth-child(3){transform:translateY(-6.8px) rotate(-45deg);}
+
+    /* Mobile responsive behavior */
+    @media (max-width: 900px) {
+      /* show burger, hide horizontal links */
+      .pf-burger { display:flex; }
+      .pf-links { display:none; }
+      .pf-cta-wrap { display:none; }
+
+      /* mobile panel: full-screen panel under bar */
+      .pf-nav {
+        display:block;
+        position: fixed;
+        left: 0; right: 0; top: var(--pf-height);
+        background: var(--pf-panel-bg);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        transform: translateY(-6px);
+        transition: transform .28s cubic-bezier(.2,.9,.2,1), opacity .22s;
+        opacity:0; pointer-events:none;
+        padding: 24px 18px;
+        border-top-left-radius: 12px;
+        border-top-right-radius: 12px;
+      }
+
+      #prakrithi-menu.pf-open .pf-nav { opacity:1; pointer-events:auto; transform: translateY(0); }
+
+      /* when open, show vertical list inside the panel */
+      .pf-nav .pf-links { display:flex; flex-direction:column; gap:12px; }
+      .pf-nav .pf-links a { display:block; padding:12px 14px; font-size:18px; background: transparent; color:var(--pf-contrast); border-radius:8px; }
+      .pf-cta-wrap { display:flex; justify-content:center; margin-top:14px; }
+    }
+
+    /* keep everything scoped */
+    #prakrithi-menu a { -webkit-tap-highlight-color: transparent; }
+
+    /* Scoped product-badge styles for Prakrithi — won't override global product css */
+.prakrithi-product-card { 
+  position: relative;        /* needed so badge can be positioned over product */
+  overflow: visible;         /* keep badge visible even if parent has overflow rules */
+}
+
+/* Target only badge elements we explicitly marked with data-pf-badge */
+.prakrithi-product-card [data-pf-badge] {
+  position: absolute;
+  top: 12px;
+  left: 12px;               /* change to right:12px for top-right placement */
+  z-index: 40;
+  pointer-events: none;     /* lets clicks pass through to product link/button */
+  display: block;
+}
+
+/* The visible pill */
+.prakrithi-product-card [data-pf-badge] .product-trending {
+  display: inline-block;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 1;
+  padding: 6px 10px;
+  color: #ffffff;
+  background: linear-gradient(180deg, #9be21f, #73b80f); /* green pill, tweak as needed */
+  border-radius: 999px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.16);
+  -webkit-font-smoothing:antialiased;
+  text-shadow: 0 1px 0 rgba(0,0,0,0.08);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+/* Small responsive tweak for narrow screens */
+@media (max-width: 480px) {
+  .prakrithi-product-card [data-pf-badge] {
+    top: 8px;
+    left: 8px;
+  }
+  .prakrithi-product-card [data-pf-badge] .product-trending {
+    padding: 5px 8px;
+    font-size: 12px;
+  }
+}
+
+  @media (max-width: 768px){
+  .breadcrumb-bg{
+    background-position: 20% calc(50% - 20px) !important;
+    background-size: cover !important;
+    padding: 100px 0 60px !important;
+  }
+    .site-breadcumb .section-title {
+   margin-top:30px !important;
+}
+}
+      
+    
+    
+    </style>
+
+  <script>
+    (function () {
+      const root = document.getElementById('prakrithi-menu');
+      if (!root) return;
+      const burger = root.querySelector('.pf-burger');
+      const panel = root.querySelector('#pf-panel');
+
+      function setOpen(open) {
+        if (open) {
+          root.classList.add('pf-open');
+          burger.setAttribute('aria-expanded', 'true');
+          panel.setAttribute('aria-hidden', 'false');
+          document.documentElement.style.overflow = 'hidden';
+        } else {
+          root.classList.remove('pf-open');
+          burger.setAttribute('aria-expanded', 'false');
+          panel.setAttribute('aria-hidden', 'true');
+          document.documentElement.style.overflow = '';
+        }
+      }
+
+      burger.addEventListener('click', function (e) {
+        setOpen(!root.classList.contains('pf-open'));
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && root.classList.contains('pf-open')) {
+          setOpen(false);
+          burger.focus();
+        }
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!root.classList.contains('pf-open')) return;
+        if (root.contains(e.target)) return;
+        setOpen(false);
+      });
+
+      panel.setAttribute('aria-hidden', 'true');
+    })();
+  </script>
+</div>
+<script>
+// Auto cache-bust - no need to rename files
+document.addEventListener("DOMContentLoaded", function(){
+  document.querySelectorAll('link[rel="stylesheet"]').forEach(function(l){
+    l.href = l.href.split('?')[0] + '?v=' + Date.now();
+  });
+});
+</script>
+    </head>
+
+    <body id="home" class="wide">
+
+        <!-- WRAPPER -->
+        <main class="wrapper"> 
+            <!-- CONTENT AREA -->
+
+
+
+            <!-- / Main Header Ends -->   
+
+            <!--Breadcrumb Section Start-->
+            <section class="breadcrumb-bg">                
+                <div class="theme-container container ">                       
+                    <div class="site-breadcumb white-clr"> <h2 class="section-title"> <span class="light-font">Contact </span> <strong class="clr-txt">Prakrithi </strong> <span class="light-font">Food </span> </h2>
+                        <ol class="breadcrumb breadcrumb-menubar">
+                            <li> <a href="index.html"> Home </a> Contact  </li>                             
+                        </ol>
+                    </div>  
+                </div>
+            </section>
+            <!--Breadcrumb Section End-->
+ <!-- Organic Farmfood Starts-->
+            <section class="organic-farm-2 ">
+
+                <img alt="" src="assets/img/extra/sec-img-7.png" class="left-bottom-img" />  
+                <img alt="" src="assets/img/extra/sec-img-8.png" class="right-top-img" />  
+
+                <div class="pattern"> 
+                    <img alt="" src="assets/img/icons/white-pattern.png">
+                </div>
+                <div class="section-icon"> 
+                    <img alt="" src="assets/img/icons/icon-1.png">
+                    <div class="ptb-15 icon"> 
+                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>  
+                        <span class="light-font"> Crafted Flavour. </span> <strong> Real Ingredients</strong>
+                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>  
+                         <h4 class="fsz-20"> <strong>Contact</strong> <span class="light-font">Prakrithi Food </span> </h4>
+                        <h2 class="fsz-50 over-txt-title"> 
+                            <span class="light-font"> WE DO <span class="over-txt light-bg">100% Quality  GUARANTEE</span> </span> 
+                            <strong>HEALTHY</strong> 
+                        </h2>
+                    </div>
+                </div>
+
+            
+            </section>
+
+            <!-- Shop Starts-->
+            <section class="contact-wrap ">
+                <div class="container rel-div pt-50">
+
+                    <div class="row">
+                                               <div class="col-md-5">
+                            <div class="contact-details">
+                                <h3 class="fsz-25"><span class="light-font">Contact </span> <strong>Address </strong>  </h3> 
+                                
+
+                                <h5 class="clr-txt fsz-12 pt-15">PRAKRITHI FOOD PRODUCTS</h5>
+                                <p>KARA, PAYYANUR,KANNUR-DIST,KERALA</p>
+
+                                <ul>
+                                    <li> <strong>Call:  </strong> <i>04985358545</i> </li>
+                                    <li> <strong>Email: </strong> <i> <a href='#'>customercare@prakrithifoods.in</a> </i> </li>
+                                   
+                                    <li> <strong>Website: </strong> <i>  <a href='www.prakrithifoods.in'> prakrithifoods.in</a> </i> </li>
+                                    
+                                </ul>
+
+                            </div>
+                        </div>
+                        <div class="col-md-7">
+                                             <h3 class="fsz-25 text-center"><span class="light-font">Send Us </span> <strong>Your Inquiry </strong>  </h3> 
+                     
+
+                        <div class="contact-form pt-50">
+                            <form id="contact-form" action="/contact-handler.php" method="post" class="contact-form row">
+
+                                <div class="form-group col-sm-4">
+                                    <input class="form-control" placeholder="Name" name="Name" id="Name" required="" type="text">
+                                </div>
+                                <div class="form-group col-sm-4">
+                                    <input class="form-control" placeholder="Email" name="Email" id="Email" required="" type="email">
+                                </div>
+                                <div class="form-group col-sm-4">
+                                    <input class="form-control" placeholder="Phone" name="Phone" id="Phone" type="text">
+                                </div>
+                                <div class="form-group col-sm-12">
+                                    <textarea class="form-control"  placeholder="Message" name="Message" id="Message" cols="12" rows="4"></textarea>
+                                </div>
+                                <div class="form-group col-sm-12 text-center pt-15">                                               
+                                    <button class="theme-btn" type="submit"> <strong> SEND EMAIL </strong> </button>                                            
+                                </div>
+                            </form>
+                        </div>
+                        </div>
+
+                    </div>
+
+               
+
+            
+
+                </div>                
+            </section>
+            <!-- / Shop Ends -->    
+             <!-- / map stats -->   
+              
+                
+                  <section class="contact-wrap sec-space-bottom">
+                <div class="container rel-div pt-50">
+
+                    <div class="row">
+                                               <div class="col-md-12">
+                           <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3083.043166205529!2d75.19088977506239!3d12.126776188116292!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTLCsDA3JzM2LjQiTiA3NcKwMTEnMzYuNSJF!5e1!3m2!1sen!2sin!4v1760075852690!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                      
+
+                    </div>
+
+                           
+            </section>  
+
+            <!-- / CONTENT AREA -->
+
+               <!-- FOOTER -->
+            <footer class="page-footer"> 
+            
+                <section class="footer-bottom">
+                    <div class="pattern"> 
+                        <img alt="" src="assets/img/icons/white-pattern.png">
+                    </div>
+                    <div class="section-icon">  
+                    <img alt="" src="assets/img/icons/icon-1.png">
+                    <div class="pt-15 icon"> 
+                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>  
+                        <span class="light-font"> a taste of </span> <strong>real food</strong>
+                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>  
+                    </div>
+                </div>
+                    <div id="to-top" class="to-top"> <i class="fa fa-arrow-circle-o-up"></i> </div>
+                    <div class="container ptb-50">
+                        <div class="row">
+                            <div class="col-md-6 col-sm-5">
+                                <p>©2025 <a href="index.html"> <strong> prakrithifoods.in</strong> </a> , all right reserved</p>
+                            </div>
+                            <div class="col-md-6 col-sm-7">
+                                <ul class="primary-navbar footer-menu">
+                                   
+                                    
+                                   <li> <a href="index.html">Home  </a> </li>
+<li> <a href="pickles.html">Pickles</a> </li>
+<li> <a href="masala.html">Masalas</a> </li>
+<li> <a href="foods.html">Other Products</a> </li>
+<li> <a href="about-us.html">About Us  </a> </li>
+<li> <a href="contact.html">Contact</a> </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </footer>
+            <!-- /FOOTER -->
+            <div id="to-top-mb" class="to-top mb"> <i class="fa fa-arrow-circle-o-up"></i> </div>
+        </main>
+        <!-- /WRAPPER -->
+
+      
+    
+
+
+
+        <!-- JS Global -->
+        <script src="assets/js/plugin/jquery-2.2.4.min.js"></script>   
+        <script src="assets/js/plugin/bootstrap.min.js"></script>
+        <script src="assets/js/plugin/bootstrap-select.min.js"></script>
+        <script src="assets/js/plugin/owl.carousel.min.js"></script>
+        <script src="assets/js/plugin/jquery.plugin.min.js"></script>
+        <script src="assets/js/plugin/jquery.countdown.js"></script>
+        <script src="assets/js/plugin/jquery.subscribe-better.min.js"></script>
+
+        <!-- Custom JS -->   
+        <script src="assets/js/theme.js"></script>
+
+<!-- place after jQuery (your page already includes jQuery) -->
+<script>
+$(function(){
+  var $form = $('#contact-form');
+  // create a place for messages
+  if ($('#contact-msg').length === 0) {
+    $form.before('<div id="contact-msg" style="display:none;margin-bottom:15px;"></div>');
+  }
+  var $msg = $('#contact-msg');
+
+  $form.on('submit', function(e){
+    e.preventDefault();
+    $msg.hide().removeClass('success error').text('');
+    var formData = $form.serialize() + '&ajax=1';
+
+    // disable button
+    var $btn = $form.find('button[type="submit"]');
+    $btn.prop('disabled', true).data('orig', $btn.html()).html('Sending...');
+
+    $.ajax({
+      url: $form.attr('action'),
+      method: $form.attr('method') || 'POST',
+      data: formData,
+      dataType: 'json',
+      timeout: 20000
+    }).done(function(resp){
+      if (resp && resp.success) {
+        $msg.addClass('success').css({color:'#155724','background':'#d4edda','padding':'12px','border-radius':'6px','border':'1px solid #c3e6cb'});
+        $msg.text(resp.message || 'Thank you — your message has been sent.');
+        $msg.show();
+        $form[0].reset();
+      } else {
+        var text = (resp && resp.message) ? resp.message : 'Send failed. Please try again later.';
+        $msg.addClass('error').css({color:'#721c24','background':'#f8d7da','padding':'12px','border-radius':'6px','border':'1px solid #f5c6cb'});
+        $msg.text(text).show();
+      }
+    }).fail(function(xhr, status, err){
+      var text = 'Request failed: ' + (err || status);
+      $msg.addClass('error').css({color:'#721c24','background':'#f8d7da','padding':'12px','border-radius':'6px','border':'1px solid #f5c6cb'});
+      $msg.text(text).show();
+    }).always(function(){
+      $btn.prop('disabled', false).html($btn.data('orig') || 'SEND EMAIL');
+    });
+  });
+});
+</script>
+
+    </body>
+</html>

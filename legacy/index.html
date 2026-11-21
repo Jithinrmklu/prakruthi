@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<!--[if IE 7]><html class="no-js ie7 oldie" lang="en-US"> <![endif]-->
+<!--[if IE 8]><html class="no-js ie8 oldie" lang="en-US"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <!--[if IE]><meta http-equiv="X-UA-Compatible" content="IE=edge"><![endif]-->
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="agency, ecommerce">
+      
+
+        <title>Prakrithifoods.in crafted to preserve authentic taste</title>
+
+        <!-- Favicon -->
+       <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+
+        <!-- Font Icon -->
+        <link href="assets/css/plugin/font-awesome.min.css" rel="stylesheet" type="text/css">  
+
+        <!-- CSS Global -->
+        <link href="assets/css/plugin/bootstrap.min.css" rel="stylesheet" type="text/css">  
+        <link href="assets/css/plugin/bootstrap-select.min.css" rel="stylesheet" type="text/css">           
+        <link href="assets/css/plugin/animate.css" rel="stylesheet" type="text/css"> 
+        <link href="assets/css/plugin/subscribe-better.css" rel="stylesheet" type="text/css"> 
+        <link href="assets/css/plugin/owl.carousel.min.css" rel="stylesheet" type="text/css">
+        <!-- Custom CSS -->
+        <link href="assets/css/theme.css" rel="stylesheet" type="text/css">
+        
+       <!-- Prakrithi Foods — Responsive Over-banner Menu (contrast fixed) -->
+<!-- Prakrithi Foods — Logo-transparent + Dark menu bar (paste inside banner wrapper) -->
+<div id="prakrithi-menu" aria-hidden="false" style="position:absolute;top:0;left:0;right:0;z-index:9999;">
+  <div class="pf-bar">
+    <div class="pf-left">
+      <a href="index.html"> <img alt="" src="assets/img/logo/main-logo.png" />  </a>
+    </div>
+
+    <div class="pf-menu-bg">
+      <button class="pf-burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="pf-panel">
+        <span class="pf-burger-line"></span>
+        <span class="pf-burger-line"></span>
+        <span class="pf-burger-line"></span>
+      </button>
+
+      <nav id="pf-panel" class="pf-nav" aria-label="Primary">
+         <ul class="pf-links" role="menubar">
+          <li role="none"><a role="menuitem" href="index.html">Home</a></li>
+          <li role="none"><a role="menuitem" href="pickles.html">Pickles</a></li>
+          <li role="none"><a role="menuitem" href="masala.html">Masalas</a></li>
+          <li role="none"><a role="menuitem" href="foods.html">Other Products</a></li>
+          <li role="none"><a role="menuitem" href="recipes.html">Recipes</a></li>
+          <li role="none"><a role="menuitem" href="about-us.html">About</a></li>
+         </ul>
+        <div class="pf-cta-wrap">
+          <a class="pf-cta" href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </div>
+  
+<div class="hero-certifications">
+    <div class="cert-item kerala-agro">
+        <img src="assets/img/keralaagro.png" alt="Kerala Agro">
+    </div>
+    <div class="cert-divider"></div>
+    <div class="cert-item iso-cert">
+        <img src="assets/img/iso22000.png" alt="ISO 22000 Certified">
+    </div>
+</div>
+
+  <style>
+    #prakrithi-menu { --pf-height: 72px; --pf-menu-bg: rgba(17,17,17,0.90); --pf-contrast: #fff; --pf-accent: #ff7d1a; --pf-panel-bg: rgba(17,17,17,0.96); font-family:inherit; pointer-events:auto; }
+    #prakrithi-menu * { box-sizing: border-box; }
+    .pf-bar {
+      height: var(--pf-height);
+        min-height: 125px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding: 0 5px;
+    z-index: 2147483647 !important; /* max z-index */
+      background: transparent;
+      position: relative;
+      gap: 12px;
+    }
+    .pf-left { display:flex; align-items:center; gap:12px; padding-left:8px; }
+    .pf-menu-bg {
+      display:flex;
+      align-items:center;
+      gap:12px;
+      padding: 8px 14px;
+      background: var(--pf-menu-bg);
+      border-radius: 999px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+      margin-right: 12px;
+    }
+    .pf-nav { display:flex; align-items:center; gap:14px; }
+    .pf-links { display:flex; gap:10px; list-style:none; margin:0; padding:0; align-items:center; }
+    .pf-links a {
+      display:inline-block;
+      padding:8px 10px;
+      text-decoration:none;
+      color:var(--pf-contrast);
+      font-size:15px;
+      border-radius:6px;
+      transition: background .12s, transform .12s;
+    }
+    .pf-links a:focus,
+    .pf-links a:hover { background: rgba(255,255,255,0.06); transform: translateY(-1px); outline:none; }
+    .pf-cta-wrap { margin-left:6px; }
+    .pf-cta {
+      padding:9px 12px;
+      background: linear-gradient(90deg, var(--pf-accent), #ff9d3a);
+      color: #fff;
+      text-decoration:none;
+      border-radius:8px;
+      font-weight:600;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.28);
+    }
+
+    /* ---- PROFESSIONAL BURGER - ONLY THIS PART CHANGED ---- */
+    .pf-burger {
+      display:none;
+      width:42px; height:42px; 
+      border-radius:50%; 
+      border:none;
+      background: rgba(255,255,255,0.12);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      color:var(--pf-contrast); 
+      cursor:pointer;
+      flex-direction:column;
+      align-items:center; 
+      justify-content:center; 
+      gap:4.5px;
+      padding:0;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.18);
+      transition: background .2s, transform .15s;
+    }
+    .pf-burger:hover{ background: rgba(255,255,255,0.18); }
+    .pf-burger:active{ transform: scale(0.95); }
+    .pf-burger:focus{ outline:none; box-shadow: 0 0 0 2px rgba(255,255,255,0.25); }
+    .pf-burger-line { 
+      display:block; 
+      width:20px; height:2.3px; 
+      margin:0; 
+      background:var(--pf-contrast); 
+      border-radius:999px; 
+      transition:transform .26s cubic-bezier(.2,.9,.2,1), opacity .2s; 
+    }
+    /* X animation when open */
+    #prakrithi-menu.pf-open .pf-burger-line:nth-child(1){ transform: translateY(6.8px) rotate(45deg); }
+    #prakrithi-menu.pf-open .pf-burger-line:nth-child(2){ opacity:0; transform: scaleX(0); }
+    #prakrithi-menu.pf-open .pf-burger-line:nth-child(3){ transform: translateY(-6.8px) rotate(-45deg); }
+
+    @media (max-width: 900px) {
+        
+        .slide-caption { display: none!important; }
+      .pf-burger { display:flex; }
+      .pf-links { display:none; }
+      .pf-cta-wrap { display:none; }
+      .pf-nav {
+        display:block;
+        position: fixed;
+        left: 0; right: 0; top: var(--pf-height);
+        background: var(--pf-panel-bg);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        transform: translateY(-6px);
+        transition: transform .28s cubic-bezier(.2,.9,.2,1), opacity .22s;
+        opacity:0; pointer-events:none;
+        padding: 24px 18px;
+        border-top-left-radius: 12px;
+        border-top-right-radius: 12px;
+      }
+      #prakrithi-menu.pf-open .pf-nav { opacity:1; pointer-events:auto; transform: translateY(0); }
+      .pf-nav .pf-links { display:flex; flex-direction:column; gap:12px; }
+      .pf-nav .pf-links a { display:block; padding:12px 14px; font-size:18px; background: transparent; color:var(--pf-contrast); border-radius:8px; }
+      .pf-cta-wrap { display:flex; justify-content:center; margin-top:14px; }
+    }
+    #prakrithi-menu a { -webkit-tap-highlight-color: transparent; }
+.prakrithi-product-card { position: relative; overflow: visible; }
+.prakrithi-product-card [data-pf-badge] { position: absolute; top: 12px; left: 12px; z-index: 40; pointer-events: none; display: block; }
+.prakrithi-product-card [data-pf-badge] .product-trending {
+  display: inline-block; font-weight: 600; font-size: 13px; line-height: 1; padding: 6px 10px; color: #ffffff;
+  background: linear-gradient(180deg, #9be21f, #73b80f); border-radius: 999px; box-shadow: 0 6px 14px rgba(0,0,0,0.16);
+}
+@media (max-width: 480px) {
+  .prakrithi-product-card [data-pf-badge] { top: 8px; left: 8px; }
+  .prakrithi-product-card [data-pf-badge] .product-trending { padding: 5px 8px; font-size: 12px; }
+}
+@keyframes beamMove {
+  0% { left: -100%; }
+  100% { left: 150%; }
+}
+    </style>
+
+  <script>
+    (function () {
+      const root = document.getElementById('prakrithi-menu');
+      if (!root) return;
+      const burger = root.querySelector('.pf-burger');
+      const panel = root.querySelector('#pf-panel');
+      function setOpen(open) {
+        if (open) {
+          root.classList.add('pf-open');
+          burger.setAttribute('aria-expanded', 'true');
+          panel.setAttribute('aria-hidden', 'false');
+          document.documentElement.style.overflow = 'hidden';
+        } else {
+          root.classList.remove('pf-open');
+          burger.setAttribute('aria-expanded', 'false');
+          panel.setAttribute('aria-hidden', 'true');
+          document.documentElement.style.overflow = '';
+        }
+      }
+      burger.addEventListener('click', function (e) {
+        setOpen(!root.classList.contains('pf-open'));
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && root.classList.contains('pf-open')) {
+          setOpen(false);
+          burger.focus();
+        }
+      });
+      document.addEventListener('click', function (e) {
+        if (!root.classList.contains('pf-open')) return;
+        if (root.contains(e.target)) return;
+        setOpen(false);
+      });
+      panel.setAttribute('aria-hidden', 'true');
+    })();
+  </script>
+</div>
+
+<script>
+// Auto cache-bust - no need to rename files
+document.addEventListener("DOMContentLoaded", function(){
+  document.querySelectorAll('link[rel="stylesheet"]').forEach(function(l){
+    l.href = l.href.split('?')[0] + '?v=' + Date.now();
+  });
+});
+</script>
+    </head>
+    <body id="home" class="wide">
+
+        <!-- WRAPPER -->
+        
+        <main class="wrapper home-wrap"> 
+            <!-- CONTENT AREA -->
+
+          
+
+            <!-- Main Slider Start -->
+            <section class="main-slide">
+                <div id="naturix-slider" class="owl-carousel nav-1">
+                    <div class="item">                        
+                        <img alt=".." src="assets/img/slider/slide_new.jpg">
+                        <div class="tbl-wrp slide-1">
+                            <div class="text-middle">
+                                <div class="tbl-cell">
+                                    <div class="slide-caption container " style=" margin-top:-140px; ">
+                                        
+                                      <div style="position:relative; display:inline-block; overflow:hidden;   padding: 5px 15px; ">
+  <h2 style="font-family: 'Poppins', sans-serif; font-weight:500; font-size:48px; color:#143d25; margin:0;">
+    Taste. Aroma. Tradition.
+  </h2>
+  <span style="position:absolute; top:0; left:-100%; width:55%; height:100%; background: linear-gradient(120deg, transparent 0%, rgba(255,255,255,0) 20%, rgba(255,255,255,1) 50%, rgba(255,255,255,0) 80%, transparent 100%); transform: skewX(-20deg); animation: beamMove 2.5s ease-in-out infinite;"></span>
+</div>
+
+                                      
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item">                       
+                        <img alt=".." src="assets/img/slider/slide_new.jpg">
+                        <div class="tbl-wrp slide-1">
+                            <div class="text-middle">
+                                <div class="tbl-cell">
+                                    <div class="slide-caption container" style=" margin-top:-140px; ">
+                                       
+                                      <div style="position:relative; display:inline-block; overflow:hidden;   padding: 5px 15px; ">
+  <h2 style="font-family: 'Poppins', sans-serif; font-weight:500; font-size:48px; color:#143d25; margin:0;">
+   Pure. Fresh. Flavorful.
+  </h2>
+  <span style="position:absolute; top:0; left:-100%; width:55%; height:100%; background: linear-gradient(120deg, transparent 0%, rgba(255,255,255,0) 20%, rgba(255,255,255,1) 50%, rgba(255,255,255,0) 80%, transparent 100%); transform: skewX(-20deg); animation: beamMove 2.5s ease-in-out infinite;"></span>
+</div>
+                                       
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>               
+            </section>
+            <!-- / Main Slider Ends -->   
+
+           
+                       <!-- Organic Farmfood Starts-->
+            <section class="organic-farm sec-space-top light-bg">
+
+                <img alt="" src="assets/img/extra/sec-img-1.png" class="left-bg-img" />  
+                <img alt="" src="assets/img/extra/sec-img-2.png" class="center-bg-img" />  
+
+                <div class="container rel-div">
+                    <div class="title-wrap">
+                        <h2 class="section-title"> <span class="light-font">we are </span> <strong>Authentic, Pure, and Ready to Cook  <img src="assets/img/icons/logo-icon.png" alt="" /> </strong> </h2>
+                        <h4 class="sub-title"> <span>Crafted Flavour. Real Ingredients </span> </h4>
+                        <p>At Prakrithi Foods, every spoonful is made to sing — rich, layered masalas and slow-cured pickles crafted to lift ordinary meals into memorable ones. Our blends are roasted, ground and packed in small batches from whole spices and pure ingredients, so the aroma hits first and the flavour follows through with depth and balance. Whether it’s a quick curry, a festive biryani or a simple rice-and-pickle plate, these ready-to-use mixes are designed to give restaurant-style results with home-kitchen ease.<br><br>  Rooted in a decade-plus of kitchen craft and careful sourcing, Prakrithi is both heirloom and hand-made: traditional recipes refined with modern quality checks to keep every jar consistent and honest.</p>
+                    </div>
+                  
+                 
+                </div>
+            </section>
+           
+           
+            <!-- Organic All Starts-->
+            <section class="organic-all sec-space-bottom">
+                <div class="pattern"> 
+                    <img alt="" src="assets/img/icons/white-pattern.png" />
+                </div>
+                <div class="section-icon"> 
+                    <img alt="" src="assets/img/icons/icon-1.png" />
+                </div>
+                <div class="container">                    
+                    <div class="organic-wrap"> 
+                        <img class="logo-img" alt="" src="assets/img/logo/logo-1.png" />
+                        <div class="tabs-box">
+                           <br><br><br>
+                        </div>
+                    </div>
+                </div>
+                <div class="container-fluid"> 
+                     
+                    <div class="col-md-12"> 
+                        <div class="tab-content organic-content row"> 
+                            <div id="product-tab-1" class="tab-pane fade active in"> 
+                                <div class="product-slider-1 dots-1"> 
+<div class="item"> 
+                                        <div class="product-box"> 
+                                            <div class="product-media"> 
+                                               
+                                               <div class="prakrithi-product-card">
+ 
+<div class="product-badge" data-pf-badge>
+    <span class="product-trending">Best Seller</span>
+  </div>
+ </div>
+
+                                               
+                                               
+                                                <img class="prod-img" alt="" src="assets/img/products/mango.png" />     
+                                                <img class="shape" alt="" src="assets/img/icons/shap-small.png" />  
+                                         
+                                            </div>                                           
+                                            <div class="product-caption"> 
+                                                <h3 class="product-title">
+                                                    <a href="#"> <span class="light-font"> Mango </span>  <strong>Pickle</strong></a>
+                                                </h3>
+                                            
+                                            </div>
+                                        </div>
+                                    </div>
+                                   
+                                   
+                                   
+                                  <div class="item"> 
+                                        <div class="product-box"> 
+                                            <div class="product-media"> 
+                                               
+                                               <div class="prakrithi-product-card">
+  
+<div class="product-badge" data-pf-badge>
+    <span class="product-trending">Best Seller</span>
+  </div>
+ </div>
+                                                <img class="prod-img" alt="" src="assets/img/products/sambar_masala.png" />     
+                                                <img class="shape" alt="" src="assets/img/icons/shap-small.png" />
+                                             
+                                       
+                                            </div>
+
+                                            <div class="product-caption"> 
+                                                <h3 class="product-title">
+                                                    <a href="#"> <span class="light-font"> Sambar  </span>  <strong>Masala</strong></a>
+                                                </h3>
+                                            
+                                            </div>
+                                        </div>
+                                    </div>        
+                                   
+                                   
+                                   
+                                    <div class="item"> 
+                                        <div class="product-box"> 
+                                            <div class="product-media"> 
+                                               
+                                               <div class="prakrithi-product-card">
+ 
+<div class="product-badge" data-pf-badge>
+    <span class="product-trending">Best Seller</span>
+  </div>
+ </div>
+
+                                               
+                                               
+                                                <img class="prod-img" alt="" src="assets/img/products/chicken_masala.png" />     
+                                                <img class="shape" alt="" src="assets/img/icons/shap-small.png" />  
+                                         
+                                            </div>                                           
+                                            <div class="product-caption"> 
+                                                <h3 class="product-title">
+                                                    <a href="#"> <span class="light-font"> Chicken</span>  <strong>Masala</strong></a>
+                                                </h3>
+                                            
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="item"> 
+                                        <div class="product-box"> 
+                                            <div class="product-media"> 
+                                               
+                                               <div class="prakrithi-product-card">
+  <div class="product-badge" data-pf-badge>
+    <span class="product-trending">Best Seller</span>
+  </div>
+
+ </div>
+                                                <img class="prod-img" alt="" src="assets/img/products/prawns_chammanthi.png" />     
+                                                <img class="shape" alt="" src="assets/img/icons/shap-small.png" />
+                                        
+                                            </div>
+
+                                            <div class="product-caption"> 
+                                                <h3 class="product-title">
+                                                    <a href="#"> <span class="light-font"> Prawns Chammandi </span>  <strong>Podi</strong></a>
+                                                </h3>
+                                         
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="item"> 
+                                        <div class="product-box active"> 
+                                            <div class="product-media"> 
+                                               
+                                               <div class="prakrithi-product-card">
+  
+
+ </div>
+                                                <img class="prod-img" alt="" src="assets/img/products/chammanthi.png" />     
+                                                <img class="shape" alt="" src="assets/img/icons/shap-small.png" />
+                                           
+                                            </div>
+
+                                            <div class="product-caption"> 
+                                                <h3 class="product-title">
+                                                    <a href="#"> <span class="light-font"> Coconut Chammandi </span>  <strong>Podi</strong></a>
+                                                </h3>
+                                          
+                                            </div>
+                                        </div>
+                                    </div>
+                             
+                                    <div class="item"> 
+                                        <div class="product-box"> 
+                                            <div class="product-media"> 
+                                               
+                                               <div class="prakrithi-product-card">
+ 
+
+ </div>
+                                                <img class="prod-img" alt="" src="assets/img/products/lemon.png" />     
+                                                <img class="shape" alt="" src="assets/img/icons/shap-small.png" />
+                                           
+                                            </div>
+
+                                            <div class="product-caption"> 
+                                                <h3 class="product-title">
+                                                    <a href="#"> <span class="light-font"> Lemon  </span>  <strong>Pickle</strong></a>
+                                                </h3>
+                                              
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="item"> 
+                                        <div class="product-box"> 
+                                            <div class="product-media"> 
+                                               
+                                               <div class="prakrithi-product-card">
+  
+
+ </div>
+                                                <img class="prod-img" alt="" src="assets/img/products/6.png" />     
+                                                <img class="shape" alt="" src="assets/img/icons/shap-small.png" />
+                                              
+                                            </div>
+
+                                            <div class="product-caption"> 
+                                                <h3 class="product-title">
+                                                    <a href="#"> <span class="light-font"> Fish </span>  <strong>Pickle </strong></a>
+                                                </h3>
+                                              
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                     <div class="item"> 
+                                        <div class="product-box"> 
+                                            <div class="product-media"> 
+                                               
+                                               <div class="prakrithi-product-card">
+  
+
+ </div>
+                                                <img class="prod-img" alt="" src="assets/img/products/7.png" />     
+                                                <img class="shape" alt="" src="assets/img/icons/shap-small.png" />
+                                              
+                                            </div>
+
+                                            <div class="product-caption"> 
+                                                <h3 class="product-title">
+                                                    <a href="#"> <span class="light-font"> White Mango  </span>  <strong>Pickle </strong></a>
+                                                </h3>
+                                              
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                     <div class="item"> 
+                                        <div class="product-box"> 
+                                            <div class="product-media"> 
+                                               
+                                               <div class="prakrithi-product-card">
+  
+
+ </div>
+                                                <img class="prod-img" alt="" src="assets/img/products/8.png" />     
+                                                <img class="shape" alt="" src="assets/img/icons/shap-small.png" />
+                                              
+                                            </div>
+
+                                            <div class="product-caption"> 
+                                                <h3 class="product-title">
+                                                    <a href="#"> <span class="light-font"> Dates  </span>  <strong>Pickle </strong></a>
+                                                </h3>
+                                              
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- / Organic All Ends -->
+
+            <!-- Organic Farmfood Starts-->
+            <section class="organic-farm sec-space-top light-bg">
+
+                <img alt="" src="assets/img/extra/sec-img-1.png" class="left-bg-img" />  
+                <img alt="" src="assets/img/extra/sec-img-2.png" class="center-bg-img" />  
+
+                <div class="container rel-div">
+                    <div class="title-wrap">
+                        <h2 class="section-title"> <span class="light-font">Why  </span> <strong> Prakrithi Stands Apart?<img src="assets/img/icons/logo-icon.png" alt="" /> </strong> </h2>
+                        <h4 class="sub-title"> <span>Handcrafted to turn every meal into a celebration</span> </h4>
+                        <p>Feast Your Senses</p>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-3 col-sm-6 text-center">
+                            <div class="feature-wrap">
+                                <img src="assets/img/extra/feature-1.png" alt="" />
+                                <h3 class="title-1 ptb-15"> <span class="light-font">Authentic </span> <strong> Taste</strong> </h3>
+                                <p>Recipes rooted in real kitchens, preserved for modern cooks.</p>
+                               
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-sm-6 text-center">
+                            <div class="feature-wrap">
+                                <img src="assets/img/extra/feature-2.png" alt="" />
+                                <h3 class="title-1 ptb-15"> <span class="light-font">Premium</span> <strong> Ingredients</strong> </h3>
+                                <p>Whole spices, no fillers, honest packaging.  </p>
+                               
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-sm-6 text-center">
+                            <div class="feature-wrap">
+                                <img src="assets/img/extra/feature-3.png" alt="" />
+                                <h3 class="title-1 ptb-15"> <span class="light-font">Small-Batch </span> <strong> care</strong> </h3>
+                                <p>Each batch is mixed and packed with quality checks. </p>
+                              
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-sm-6 text-center">
+                            <div class="feature-wrap">
+                                <img src="assets/img/extra/feature-4.png" alt="" />
+                                <h3 class="title-1 ptb-15"> <span class="light-font">Ready-to </span> <strong>Use</strong> </h3>
+                                <p>Save time without compromising on depth of flavour. </p>
+                              
+                            </div>
+                        </div>
+                    </div>
+
+                
+                </div>
+            </section>
+            <!-- / Organic Farmfood Ends -->
+
+                  
+
+
+            <!-- Deals Starts-->
+            <section class="deals sec-space light-bg">
+                <img alt="" src="assets/img/extra/sec-img-3.png" class="right-bg-img" />  
+                <img alt="" src="assets/img/extra/sec-img-4.png" class="left-bg-img" />  
+
+                <div class="container"> 
+                    <div class="row"> 
+                        <div class="col-sm-5 text-right"> 
+                            
+                            <h2 class="section-title"> <span class="light-font">How It’s Made </span> <strong>Taste with Integrity</strong> </h2>
+                        </div>
+                        <div class="col-sm-2 text-center no-padding"> 
+                            <img alt="" src="assets/img/extra/deal.png" />
+                        </div>
+                        <div class="col-sm-5"> 
+                            <p>We marry family recipes with kitchen-grade quality control. Spices are roasted, ground, and blended in controlled batches; pickles are cured and rested to develop layered tang. Simple: real ingredients — real flavour. </p>
+                        </div>
+                    </div>
+                  
+                 
+
+                </div>
+            </section>
+            <!-- / Deals Ends -->
+
+           
+
+
+            
+           
+           
+           
+           
+
+            <!-- / CONTENT AREA -->
+
+            <!-- FOOTER -->
+            <footer class="page-footer"> 
+            
+                <section class="footer-bottom">
+                    <div class="pattern"> 
+                        <img alt="" src="assets/img/icons/white-pattern.png">
+                    </div>
+                    <div class="section-icon">  
+                    <img alt="" src="assets/img/icons/icon-1.png">
+                    <div class="pt-15 icon"> 
+                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>  
+                        <span class="light-font"> a taste of </span> <strong>real food</strong>
+                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>  
+                    </div>
+                </div>
+                    <div id="to-top" class="to-top"> <i class="fa fa-arrow-circle-o-up"></i> </div>
+                    <div class="container ptb-50">
+                        <div class="row">
+                            <div class="col-md-6 col-sm-5">
+                                <p>©2025 <a href="index.html"> <strong> prakrithifoods.in</strong> </a> , all right reserved</p>
+                            </div>
+                            <div class="col-md-6 col-sm-7">
+                                <ul class="primary-navbar footer-menu">
+                                   
+                                    
+<li> <a href="index.html">Home  </a> </li>
+<li> <a href="pickles.html">Pickles</a> </li>
+<li> <a href="masala.html">Masalas</a> </li>
+<li> <a href="foods.html">Other Products</a> </li>
+<li> <a href="about-us.html">About Us  </a> </li>
+<li> <a href="contact.html">Contact</a> </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </footer>
+            <!-- /FOOTER -->
+            <div id="to-top-mb" class="to-top mb"> <i class="fa fa-arrow-circle-o-up"></i> </div>
+        </main>
+        <!-- /WRAPPER -->
+
+      
+    
+
+
+
+        <!-- JS Global -->
+        <script src="assets/js/plugin/jquery-2.2.4.min.js"></script>   
+        <script src="assets/js/plugin/bootstrap.min.js"></script>
+        <script src="assets/js/plugin/bootstrap-select.min.js"></script>
+        <script src="assets/js/plugin/owl.carousel.min.js"></script>
+        <script src="assets/js/plugin/jquery.plugin.min.js"></script>
+        <script src="assets/js/plugin/jquery.countdown.js"></script>
+        <script src="assets/js/plugin/jquery.subscribe-better.min.js"></script>
+
+        <!-- Custom JS -->   
+        <script src="assets/js/theme.js"></script>
+
+
+    </body>
+</html>
