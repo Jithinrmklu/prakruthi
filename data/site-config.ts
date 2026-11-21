@@ -29,10 +29,10 @@ export const siteConfig: SiteConfig = {
     { label: 'Home', href: '/' },
     { label: 'Pickles', href: '/pickles' },
     { label: 'Masalas', href: '/masalas' },
-    { label: 'Other Products', href: '/other-products' },
+    { label: 'Other Products', href: '/products' },
     { label: 'Recipes', href: '/recipes' },
     { label: 'About', href: '/about' },
-    { label: 'For Business', href: '/for-business' },
+    { label: 'For Business', href: '/business' },
   ],
   contact: {
     address: 'KARA, PAYYANUR, KANNUR-DIST, KERALA',
