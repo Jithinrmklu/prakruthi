@@ -54,7 +54,7 @@ export function SiteHeader() {
             </ul>
           )}
           <Link
-            href="/for-business"
+            href="/contact"
             className="rounded-md bg-spice px-4 py-2 font-body text-sm font-semibold text-cream transition-colors hover:bg-spice-dark"
           >
             Contact
