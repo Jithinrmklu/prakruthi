@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { Button } from '@/components/ui/Button';
+import { CertificationBadge } from '@/components/ui/CertificationBadge';
 import { certifications } from '@/data/certifications';
 
 export const metadata: Metadata = {
@@ -48,11 +49,10 @@ export default function BusinessPage() {
       <div className="mt-8 max-w-3xl space-y-4">
         <p className="font-body text-base text-charcoal">
           Prakrithi Foods is built on more than 15 years of culinary experience, founded by a
-          restaurateur who brought time-tested family recipes into a dedicated range of
-          ready-to-use curry spices, masalas, and pickles. Manufactured at Prakrithi Food
-          Product, Payyannur, our processes are backed by recognized food safety and quality
-          certifications, making our catalogue a dependable choice for retail shelves and
-          distribution partners alike.
+          restaurateur who brought time-tested recipes into a dedicated range of ready-to-use
+          curry spices, masalas, and pickles. Manufactured at Prakrithi Food Product, Payyannur,
+          our processes are backed by recognized food safety and quality certifications, making
+          our catalogue a dependable choice for retail shelves and distribution partners alike.
         </p>
       </div>
 
@@ -60,17 +60,7 @@ export default function BusinessPage() {
         <SectionHeading eyebrow="Certifications" title="Trusted & Certified" />
         <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-4">
           {certifications.map((certification) => (
-            <div
-              key={certification.id}
-              className="flex flex-col items-center gap-1 rounded-md bg-sand px-4 py-3 text-center"
-            >
-              <span className="font-display text-sm font-semibold text-leaf">
-                {certification.name}
-              </span>
-              <span className="font-body text-xs text-charcoal">
-                {certification.detail.replace(`${certification.name} `, '')}
-              </span>
-            </div>
+            <CertificationBadge key={certification.id} id={certification.id} showDetail={false} />
           ))}
         </div>
       </div>
