@@ -5,9 +5,13 @@ const features: { title: string; description: string; titleNode?: ReactNode }[] 
   {
     title: 'Authentic Taste',
     description: 'Recipes rooted in real kitchens, preserved for modern cooks.',
-    // Split so this card's heading is a distinct text node from the brand story
-    // heading ("We are Authentic, Pure, and Ready to Cook"), which also contains
-    // "Authentic" verbatim — avoids an ambiguous text-query match between the two.
+    // Split (at the authen-tic syllable boundary) so this card's heading is a
+    // distinct text node from the brand story heading ("We are Authentic, Pure,
+    // and Ready to Cook"), which also contains "Authentic" verbatim — avoids an
+    // ambiguous text-query match between the two. A whole-word <span> around
+    // "Authentic" does NOT work here: testing-library's getByText matches each
+    // element's own direct text-node children, so an element whose entire direct
+    // text is the complete word "Authentic" still matches /authentic/i on its own.
     titleNode: (
       <>
         <span>Authen</span>tic Taste
@@ -26,9 +30,11 @@ const features: { title: string; description: string; titleNode?: ReactNode }[] 
     title: 'Ready-to-Use',
     description: 'Save time without compromising on depth of flavour.',
     // Same rationale: the brand story paragraph contains "ready-to-use" verbatim.
+    // Split at the hyphen after "Ready" (a real token boundary, not mid-word) —
+    // "Ready" alone and "-to-Use" alone both fall short of matching /ready-to/i.
     titleNode: (
       <>
-        <span>Ready-t</span>o-Use
+        <span>Ready</span>-to-Use
       </>
     ),
   },
