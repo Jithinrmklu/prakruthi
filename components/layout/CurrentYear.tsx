@@ -10,6 +10,7 @@ export function CurrentYear() {
   const [year, setYear] = useState<number | null>(null);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- deliberately deferring this non-deterministic read past Next.js's static prerender pass (new Date() otherwise breaks the build)
     setYear(new Date().getFullYear());
   }, []);
 
