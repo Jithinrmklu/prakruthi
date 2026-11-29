@@ -33,3 +33,59 @@ body {
   color: var(--color-charcoal);
   font-family: var(--font-body);
 }
+
+/*
+ * Warm-heritage texture + motifs — subtle, printed-paper feel for the
+ * homepage sections so flat colour bands read as crafted rather than flat.
+ */
+
+/* Faint linen/paper grain. Very low-contrast layered gradients — reads as
+ * warmth and tooth, never as a visible pattern. Layer over any warm surface. */
+.paper-texture {
+  position: relative;
+}
+.paper-texture::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 25% 15%, rgba(195, 81, 46, 0.04) 0, transparent 45%),
+    radial-gradient(circle at 80% 80%, rgba(58, 90, 64, 0.045) 0, transparent 40%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(43, 36, 32, 0.012) 0,
+      rgba(43, 36, 32, 0.012) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+}
+
+/* Thin heritage divider — a short centred rule with a turmeric diamond,
+ * used under eyebrows/headings to add a crafted, editorial touch. */
+.heritage-rule {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.heritage-rule::before,
+.heritage-rule::after {
+  content: '';
+  height: 1px;
+  width: 1.75rem;
+  background: linear-gradient(to right, transparent, var(--color-turmeric));
+}
+.heritage-rule::after {
+  background: linear-gradient(to left, transparent, var(--color-turmeric));
+}
+
+/* Drop cap for editorial lead paragraphs. */
+.dropcap::first-letter {
+  float: left;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 3.25rem;
+  line-height: 0.78;
+  padding: 0.25rem 0.6rem 0 0;
+  color: var(--color-spice);
+}

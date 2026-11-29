@@ -42,7 +42,7 @@ export function MobileNav({ items }: MobileNavProps) {
   }, [open]);
 
   return (
-    <div ref={rootRef} className="md:hidden">
+    <div ref={rootRef} className="lg:hidden">
       <button
         ref={burgerRef}
         type="button"
@@ -50,7 +50,7 @@ export function MobileNav({ items }: MobileNavProps) {
         aria-expanded={open}
         aria-controls="mobile-nav-panel"
         onClick={() => setOpen((value) => !value)}
-        className="relative flex h-10 w-10 flex-col items-center justify-center gap-1.5 rounded-full text-charcoal"
+        className="relative flex h-10 w-10 flex-col items-center justify-center gap-1.5 rounded-full text-cream transition-colors hover:text-turmeric"
       >
         <span
           className={`block h-0.5 w-5 rounded-full bg-current transition-transform ${
@@ -73,15 +73,15 @@ export function MobileNav({ items }: MobileNavProps) {
         id="mobile-nav-panel"
         aria-label="Primary"
         hidden={!open}
-        className="absolute inset-x-0 top-full z-50 border-t border-sand bg-cream px-4 py-4 shadow-lg"
+        className="absolute inset-x-0 top-full z-50 rounded-b-2xl border-t border-cream/20 bg-cream/95 px-4 py-4 shadow-lg backdrop-blur-md"
       >
-        <ul className="flex flex-col gap-2">
+        <ul className="flex flex-col gap-1">
           {items.map((item) => (
             <li key={item.href}>
               <Link
                 href={item.href}
                 onClick={() => setOpen(false)}
-                className="block rounded-md px-3 py-2 text-base font-body text-charcoal hover:bg-sand"
+                className="block rounded-lg px-3 py-2.5 text-base font-body font-medium text-charcoal transition-colors hover:bg-sand hover:text-spice"
               >
                 {item.label}
               </Link>

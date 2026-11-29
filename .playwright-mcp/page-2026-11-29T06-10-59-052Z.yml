@@ -1,0 +1,144 @@
+- generic [active] [ref=f6e1]:
+  - banner [ref=f6e2]:
+    - generic [ref=f6e3]:
+      - link [ref=f6e4] [cursor=pointer]:
+        - /url: /
+        - img "Prakrithi Foods" [ref=f6e5]
+      - navigation "Primary" [ref=f6e6]:
+        - list [ref=f6e7]:
+          - listitem [ref=f6e8]:
+            - link "Home" [ref=f6e9] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f6e10]:
+            - link "Pickles" [ref=f6e11] [cursor=pointer]:
+              - /url: /pickles
+          - listitem [ref=f6e12]:
+            - link "Masalas" [ref=f6e13] [cursor=pointer]:
+              - /url: /masalas
+          - listitem [ref=f6e14]:
+            - link "Other Products" [ref=f6e15] [cursor=pointer]:
+              - /url: /products
+          - listitem [ref=f6e16]:
+            - link "Recipes" [ref=f6e17] [cursor=pointer]:
+              - /url: /recipes
+          - listitem [ref=f6e18]:
+            - link "About" [ref=f6e19] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=f6e20]:
+            - link "For Business" [ref=f6e21] [cursor=pointer]:
+              - /url: /business
+      - link "Contact" [ref=f6e23] [cursor=pointer]:
+        - /url: /contact
+  - main [ref=f6e24]:
+    - generic [ref=f6e25]:
+      - generic [ref=f6e26]:
+        - img "A lineup of Prakrithi Foods pickles and masalas styled with fresh ingredients" [ref=f6e27]
+        - generic [ref=f6e30]:
+          - paragraph [ref=f6e31]: Pure. Fresh. Flavorful.
+          - heading "Taste. Aroma. Tradition." [level=1] [ref=f6e32]
+          - paragraph [ref=f6e33]: Handcrafted pickles and masalas, rooted in Kerala kitchens and made for yours.
+          - generic [ref=f6e34]:
+            - link "Explore Products" [ref=f6e35] [cursor=pointer]:
+              - /url: /products
+            - link "See Recipes" [ref=f6e36] [cursor=pointer]:
+              - /url: /recipes
+      - generic [ref=f6e37]:
+        - generic [ref=f6e38]:
+          - paragraph [ref=f6e39]: Crafted Flavour. Real Ingredients
+          - heading "We are Authentic, Pure, and Ready to Cook" [level=2] [ref=f6e40]
+        - paragraph [ref=f6e42]: "At Prakrithi Foods, every spoonful is made to sing — rich, layered masalas and slow-cured pickles crafted to lift ordinary meals into memorable ones. Our blends are roasted, ground and packed in small batches from whole spices and pure ingredients, so the aroma hits first and the flavour follows through with depth and balance. Whether it's a quick curry, a festive biryani or a simple rice-and-pickle plate, these ready-to-use mixes are designed to give restaurant-style results with home-kitchen ease. Rooted in a decade-plus of kitchen craft and careful sourcing, Prakrithi is both heirloom and hand-made: traditional recipes refined with modern quality checks to keep every jar consistent and honest."
+      - generic [ref=f6e44]:
+        - generic [ref=f6e45]:
+          - paragraph [ref=f6e46]: Handcrafted to turn every meal into a celebration
+          - heading "Why Prakrithi Stands Apart?" [level=2] [ref=f6e47]
+        - generic [ref=f6e48]:
+          - generic [ref=f6e49]:
+            - heading "Authentic Taste" [level=3] [ref=f6e50]
+            - paragraph [ref=f6e51]: Recipes rooted in real kitchens, preserved for modern cooks.
+          - generic [ref=f6e52]:
+            - heading "Premium Ingredients" [level=3] [ref=f6e53]
+            - paragraph [ref=f6e54]: Whole spices, no fillers, honest packaging.
+          - generic [ref=f6e55]:
+            - heading "Small-Batch Care" [level=3] [ref=f6e56]
+            - paragraph [ref=f6e57]: Each batch is mixed and packed with quality checks.
+          - generic [ref=f6e58]:
+            - heading "Ready-to-Use" [level=3] [ref=f6e59]
+            - paragraph [ref=f6e60]: Save time without compromising on depth of flavour.
+      - generic [ref=f6e61]:
+        - generic [ref=f6e62]:
+          - paragraph [ref=f6e63]: Our Range
+          - heading "A Taste of What We Make" [level=2] [ref=f6e64]
+          - paragraph [ref=f6e65]: A small selection from our pickles, masalas, and specialty products.
+        - generic [ref=f6e66]:
+          - article [ref=f6e67]:
+            - img "Mango Pickle" [ref=f6e68]
+            - heading "Mango Pickle" [level=3] [ref=f6e69]
+            - paragraph [ref=f6e70]: A tangy-sour favorite with rich spice notes and long shelf life.
+            - list [ref=f6e71]:
+              - listitem [ref=f6e72]: 500 g
+              - listitem [ref=f6e73]: 200 g
+          - article [ref=f6e74]:
+            - img "Biriyani Special Pickle" [ref=f6e75]
+            - heading "Biriyani Special Pickle" [level=3] [ref=f6e76]
+            - paragraph [ref=f6e77]: A rich, aromatic blend crafted to complement biriyani.
+            - list [ref=f6e78]:
+              - listitem [ref=f6e79]: 500 g
+              - listitem [ref=f6e80]: 200 g
+          - article [ref=f6e81]:
+            - img "Chicken Masala Koottu" [ref=f6e82]
+            - heading "Chicken Masala Koottu" [level=3] [ref=f6e83]
+            - paragraph [ref=f6e84]: A robust mix of roasted spices for deep, traditional chicken curry.
+            - list [ref=f6e85]:
+              - listitem [ref=f6e86]: 100 g
+          - article [ref=f6e87]:
+            - img "Dried Mango" [ref=f6e88]
+            - heading "Dried Mango" [level=3] [ref=f6e89]
+            - paragraph [ref=f6e90]: Sun-dried mango slices with a naturally tangy, chewy bite.
+            - list [ref=f6e91]:
+              - listitem [ref=f6e92]: 250 g
+        - link "View all products →" [ref=f6e94] [cursor=pointer]:
+          - /url: /products
+      - generic [ref=f6e96]:
+        - generic [ref=f6e97]:
+          - paragraph [ref=f6e98]: Certifications
+          - heading "Trusted & Certified" [level=2] [ref=f6e99]
+        - generic [ref=f6e100]:
+          - generic [ref=f6e101]: ISO 22000
+          - generic [ref=f6e103]: Kerala Agro
+          - generic [ref=f6e105]: FSSAI
+          - generic [ref=f6e107]: Vegan
+      - generic [ref=f6e110]:
+        - heading "Looking to Stock Prakrithi Foods?" [level=2] [ref=f6e111]
+        - paragraph [ref=f6e112]: We partner with distributors and retailers who value quality-assured Indian spices and pickles.
+        - link "For Business" [ref=f6e114] [cursor=pointer]:
+          - /url: /business
+  - contentinfo [ref=f6e115]:
+    - generic [ref=f6e116]:
+      - navigation "Footer" [ref=f6e117]:
+        - list [ref=f6e118]:
+          - listitem [ref=f6e119]:
+            - link "Home" [ref=f6e120] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f6e121]:
+            - link "Pickles" [ref=f6e122] [cursor=pointer]:
+              - /url: /pickles
+          - listitem [ref=f6e123]:
+            - link "Masalas" [ref=f6e124] [cursor=pointer]:
+              - /url: /masalas
+          - listitem [ref=f6e125]:
+            - link "Other Products" [ref=f6e126] [cursor=pointer]:
+              - /url: /products
+          - listitem [ref=f6e127]:
+            - link "Recipes" [ref=f6e128] [cursor=pointer]:
+              - /url: /recipes
+          - listitem [ref=f6e129]:
+            - link "About" [ref=f6e130] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=f6e131]:
+            - link "For Business" [ref=f6e132] [cursor=pointer]:
+              - /url: /business
+      - generic [ref=f6e133]:
+        - paragraph [ref=f6e134]: © 2026 prakrithifoods.in, all rights reserved
+        - paragraph [ref=f6e135]: a taste of real food
+  - button "Open Next.js Dev Tools" [ref=f6e141] [cursor=pointer]
+  - alert [ref=f6e145]

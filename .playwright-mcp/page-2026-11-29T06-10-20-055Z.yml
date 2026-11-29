@@ -1,0 +1,113 @@
+- generic [active] [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - link [ref=f1e4] [cursor=pointer]:
+        - /url: /
+        - img "Prakrithi Foods" [ref=f1e5]
+      - navigation "Primary" [ref=f1e6]:
+        - list [ref=f1e7]:
+          - listitem [ref=f1e8]:
+            - link "Home" [ref=f1e9] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f1e10]:
+            - link "Pickles" [ref=f1e11] [cursor=pointer]:
+              - /url: /pickles
+          - listitem [ref=f1e12]:
+            - link "Masalas" [ref=f1e13] [cursor=pointer]:
+              - /url: /masalas
+          - listitem [ref=f1e14]:
+            - link "Other Products" [ref=f1e15] [cursor=pointer]:
+              - /url: /products
+          - listitem [ref=f1e16]:
+            - link "Recipes" [ref=f1e17] [cursor=pointer]:
+              - /url: /recipes
+          - listitem [ref=f1e18]:
+            - link "About" [ref=f1e19] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=f1e20]:
+            - link "For Business" [ref=f1e21] [cursor=pointer]:
+              - /url: /business
+      - link "Contact" [ref=f1e23] [cursor=pointer]:
+        - /url: /contact
+  - main [ref=f1e24]:
+    - generic [ref=f1e25]:
+      - navigation "Breadcrumb" [ref=f1e26]:
+        - list [ref=f1e27]:
+          - listitem [ref=f1e28]:
+            - link "Home" [ref=f1e29] [cursor=pointer]:
+              - /url: /
+            - generic [aria-hidden] [ref=f1e30]: /
+          - listitem [ref=f1e31]:
+            - generic [ref=f1e32]: Contact
+      - generic [ref=f1e34]:
+        - paragraph [ref=f1e35]: Get In Touch
+        - heading "Contact Us" [level=2] [ref=f1e36]
+        - paragraph [ref=f1e37]: Have a question about our products, or interested in a business partnership? We'd love to hear from you.
+      - generic [ref=f1e38]:
+        - generic [ref=f1e39]:
+          - generic [ref=f1e40]:
+            - generic [ref=f1e41]:
+              - heading "Address" [level=2] [ref=f1e42]
+              - paragraph [ref=f1e43]: KARA, PAYYANUR, KANNUR-DIST, KERALA
+            - generic [ref=f1e44]:
+              - heading "Phone" [level=2] [ref=f1e45]
+              - paragraph [ref=f1e46]:
+                - link "04985358545" [ref=f1e47] [cursor=pointer]:
+                  - /url: tel:+914985358545
+            - generic [ref=f1e48]:
+              - heading "Email" [level=2] [ref=f1e49]
+              - paragraph [ref=f1e50]:
+                - link "customercare@prakrithifoods.in" [ref=f1e51] [cursor=pointer]:
+                  - /url: mailto:customercare@prakrithifoods.in
+          - iframe [ref=f1e53]
+        - generic [ref=f1e54]:
+          - heading "Send us a message" [level=2] [ref=f1e55]
+          - generic [ref=f1e57]:
+            - generic [ref=f1e58]:
+              - generic [ref=f1e59]: Name
+              - textbox "Name" [ref=f1e60]
+            - generic [ref=f1e61]:
+              - generic [ref=f1e62]: Email
+              - textbox "Email" [ref=f1e63]
+            - generic [ref=f1e64]:
+              - generic [ref=f1e65]: Phone
+              - textbox "Phone" [ref=f1e66]
+            - generic [ref=f1e67]:
+              - generic [ref=f1e68]: Inquiry type
+              - combobox "Inquiry type" [ref=f1e69]:
+                - option "General" [selected]
+                - option "Business"
+            - generic [ref=f1e70]:
+              - generic [ref=f1e71]: Message
+              - textbox "Message" [ref=f1e72]
+            - button "Send message" [ref=f1e73]
+  - contentinfo [ref=f1e74]:
+    - generic [ref=f1e75]:
+      - navigation "Footer" [ref=f1e76]:
+        - list [ref=f1e77]:
+          - listitem [ref=f1e78]:
+            - link "Home" [ref=f1e79] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f1e80]:
+            - link "Pickles" [ref=f1e81] [cursor=pointer]:
+              - /url: /pickles
+          - listitem [ref=f1e82]:
+            - link "Masalas" [ref=f1e83] [cursor=pointer]:
+              - /url: /masalas
+          - listitem [ref=f1e84]:
+            - link "Other Products" [ref=f1e85] [cursor=pointer]:
+              - /url: /products
+          - listitem [ref=f1e86]:
+            - link "Recipes" [ref=f1e87] [cursor=pointer]:
+              - /url: /recipes
+          - listitem [ref=f1e88]:
+            - link "About" [ref=f1e89] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=f1e90]:
+            - link "For Business" [ref=f1e91] [cursor=pointer]:
+              - /url: /business
+      - generic [ref=f1e92]:
+        - paragraph [ref=f1e93]: © 2026 prakrithifoods.in, all rights reserved
+        - paragraph [ref=f1e94]: a taste of real food
+  - button "Open Next.js Dev Tools" [ref=f1e100] [cursor=pointer]
+  - alert [ref=f1e104]

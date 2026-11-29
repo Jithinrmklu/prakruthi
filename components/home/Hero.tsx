@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/Button';
 
 export function Hero() {
   return (
-    <section className="relative flex min-h-[32rem] items-center overflow-hidden bg-leaf-dark">
+    <section className="relative -mt-[72px] flex min-h-screen items-center overflow-hidden bg-leaf-dark">
       <Image
         src="/images/hero/slide-new.jpg"
         alt="A lineup of Prakrithi Foods pickles and masalas styled with fresh ingredients"
@@ -13,7 +13,7 @@ export function Hero() {
         className="object-cover object-center opacity-90"
       />
       <div className="absolute inset-0 bg-gradient-to-r from-charcoal/80 via-charcoal/40 to-transparent" />
-      <div className="relative mx-auto max-w-6xl px-4 py-24 sm:px-6 lg:px-8">
+      <div className="relative mx-auto max-w-6xl px-4 pt-28 pb-24 sm:px-6 lg:px-8">
         <div className="max-w-xl">
           <p className="font-body text-sm font-semibold uppercase tracking-wide text-turmeric">
             Pure. Fresh. Flavorful.
