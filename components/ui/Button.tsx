@@ -12,7 +12,10 @@ interface ButtonProps {
 
 const variantClasses: Record<ButtonVariant, string> = {
   primary: 'bg-spice text-cream hover:bg-spice-dark',
-  secondary: 'bg-transparent text-spice border border-spice hover:bg-spice hover:text-cream',
+  // Legible over photographic backgrounds (the hero): cream outline + text on a
+  // subtle blurred scrim, filling cream on hover.
+  secondary:
+    'border border-cream/70 bg-charcoal/20 text-cream backdrop-blur-sm hover:bg-cream hover:text-charcoal hover:border-cream',
 };
 
 const baseClasses =
