@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: 'About Us | Prakrithi Foods',
   description:
     'Discover the story behind Prakrithi Foods — our founding, our vision, and our mission to bring authentic Indian spices and pickles to kitchens everywhere.',
+  alternates: { canonical: '/about' },
 };
 
 const missionStatements = [

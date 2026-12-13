@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   title: 'Prakrithi Foods | Authentic Kerala Pickles & Masalas',
   description:
     'Prakrithi Foods crafts authentic, ready-to-use pickles and masalas in small batches from whole spices and pure ingredients — heirloom recipes, hand-made with modern quality checks.',
+  alternates: { canonical: '/' },
 };
 
 export default function HomePage() {

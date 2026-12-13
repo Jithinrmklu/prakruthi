@@ -8,6 +8,7 @@ import { describe, it, expect, vi } from 'vitest';
 vi.mock('@/data/site-config', () => ({
   siteConfig: {
     nav: [{ label: 'Masalas', href: '/masalas' }],
+    contactLink: { label: 'Contact', href: '/contact' },
     contact: {
       address: '',
       phone: '',

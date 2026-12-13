@@ -62,7 +62,7 @@ export function SiteHeader() {
           </Link>
         </div>
 
-        <MobileNav items={nav} />
+        <MobileNav items={[...nav, siteConfig.contactLink]} />
       </div>
     </header>
   );

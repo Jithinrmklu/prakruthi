@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: 'Pickles | Prakrithi Foods',
   description:
     'Explore our collection of authentic Kerala pickles, crafted with traditional recipes and premium ingredients for generations.',
+  alternates: { canonical: '/pickles' },
 };
 
 export default function PicklesPage() {

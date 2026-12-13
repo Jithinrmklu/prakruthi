@@ -23,6 +23,7 @@ export async function generateMetadata({ params }: RecipePageProps): Promise<Met
   return {
     title: `${recipe.title} | Prakrithi Foods`,
     description: `Learn how to make ${recipe.title} with Prakrithi Foods spice blends. Ingredients, nutrition facts, and step-by-step instructions.`,
+    alternates: { canonical: `/recipes/${recipe.slug}` },
   };
 }
 

@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: 'Masalas | Prakrithi Foods',
   description:
     'Premium Indian spice blends and masalas with authentic Kerala flavors, perfect for traditional cooking.',
+  alternates: { canonical: '/masalas' },
 };
 
 export default function MasalasPage() {

@@ -19,12 +19,15 @@ export interface SocialLink {
 }
 
 export interface SiteConfig {
+  url: string;
   nav: NavItem[];
+  contactLink: NavItem;
   contact: ContactInfo;
   social: SocialLink[];
 }
 
 export const siteConfig: SiteConfig = {
+  url: 'https://www.prakrithifoods.in',
   nav: [
     { label: 'Home', href: '/' },
     { label: 'Pickles', href: '/pickles' },
@@ -34,6 +37,9 @@ export const siteConfig: SiteConfig = {
     { label: 'About', href: '/about' },
     { label: 'For Business', href: '/business' },
   ],
+  // Shown as a CTA button on desktop, so it is kept out of `nav`; the mobile
+  // menu and footer append it so it is reachable everywhere.
+  contactLink: { label: 'Contact', href: '/contact' },
   contact: {
     address: 'KARA, PAYYANUR, KANNUR-DIST, KERALA',
     phone: '04985358545',

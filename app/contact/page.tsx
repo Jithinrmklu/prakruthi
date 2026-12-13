@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   title: 'Contact Us | Prakrithi Foods',
   description:
     'Get in touch with Prakrithi Foods for general enquiries or business and distribution partnerships. Find our address, phone, email, and location.',
+  alternates: { canonical: '/contact' },
 };
 
 interface ContactPageProps {

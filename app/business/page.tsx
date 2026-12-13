@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   title: 'Business & Partners | Prakrithi Foods',
   description:
     'Partner with Prakrithi Foods: 15+ years of time-tested recipes, certified food safety standards, and a 26-product range across pickles, masalas, and specialty foods.',
+  alternates: { canonical: '/business' },
 };
 
 const productCategories = [

@@ -24,7 +24,7 @@ export function SiteFooter() {
         {/* Footer Navigation */}
         <nav aria-label="Footer" className="mb-8">
           <ul className="flex flex-wrap gap-6">
-            {siteConfig.nav.map((item) => (
+            {[...siteConfig.nav, siteConfig.contactLink].map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}

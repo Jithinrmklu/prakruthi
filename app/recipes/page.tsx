@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: 'Recipes | Prakrithi Foods',
   description:
     'Delicious traditional recipes using Prakrithi Foods spice blends and seasonings. Explore authentic Kerala cooking with our carefully curated collection.',
+  alternates: { canonical: '/recipes' },
 };
 
 export default function RecipesPage() {
